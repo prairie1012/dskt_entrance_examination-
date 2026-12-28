@@ -34,7 +34,7 @@ dskt_entrance_test/
 
 ### 1. Tải mã nguồn về máy
 ```bash
-git clone <link-github-cua-ban>
+git clone https://github.com/prairie1012/dskt_entrance_examination-
 cd dskt_entrance_test
 ```
 
@@ -60,11 +60,6 @@ pip install -r requirements.txt
 
 ### 4. Dữ liệu
 Dữ liệu đã được tích hợp sẵn trong thư mục `data/` của repository, bạn không cần tải hay cài đặt thêm.
-
-*(Tùy chọn)* Nếu bạn muốn trỏ code sang một thư mục dữ liệu khác ở trên máy, hãy chạy thêm lệnh sau trước khi chạy code:
-* **Windows (PowerShell):**
-  ```powershell
-  $env:DSKT_DATA_DIR = "D:\duong-dan-den-data"
 
 ### 5. Chạy dự án
 Chạy lần lượt từng bước (hoặc chạy từng model riêng ở Bước 3: `03a` -> `03e`):
