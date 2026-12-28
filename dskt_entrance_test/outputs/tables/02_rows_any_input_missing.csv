@@ -1,0 +1,4 @@
+﻿dataset,n_rows,n_rows_any_input_missing,pct
+04_multi_complete,2175,0,0.0
+05_multi_missing,2175,1174,53.98
+06_external,2175,1618,74.39

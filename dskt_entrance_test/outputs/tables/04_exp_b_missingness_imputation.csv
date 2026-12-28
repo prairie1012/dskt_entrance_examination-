@@ -1,0 +1,5 @@
+﻿experiment,train_source,test_source,imputer,n_test,macro_f1,balanced_accuracy
+B0_Control_04_complete,04,04,median,435,0.6179,0.6625
+B1_Missing_05_median,05,05,median,435,0.6015,0.6493
+B2_Missing_05_median_plus_indicator,05,05,median+indicator,435,0.6038,0.6511
+B3_Missing_05_knn5,05,05,knn,435,0.6089,0.6521

@@ -1,0 +1,6 @@
+﻿column,train_median_used,indicator_column,n_flagged_train,n_flagged_val,n_flagged_test
+ABETA,810.0584,ABETA_is_missing,172,64,63
+TAU,272.4078,TAU_is_missing,203,51,60
+PTAU,25.4957,PTAU_is_missing,194,61,61
+AMYLOID_PET,1.4458,AMYLOID_PET_is_missing,209,60,67
+FDG,1.2413,FDG_is_missing,206,67,68

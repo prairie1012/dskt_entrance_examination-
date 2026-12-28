@@ -1,0 +1,8 @@
+﻿dataset_key,filename,n_rows,n_cols,n_unique_synth_id,n_duplicate_id_rows,n_exact_duplicate_rows,target_candidates,total_missing_cells,cohorts
+01_mri_dx,01_mri_summary_dx.csv,2175,19,2175,0,0,"DX, DX_AD_CN",969,N/A
+02_mri_mmse,02_mri_summary_mmse.csv,2175,18,2175,0,0,MMSE,0,N/A
+03_ct_reduced,03_cortical_thickness_reduced.csv,2175,37,2175,0,0,"DX, DX_AD_CN, MMSE",969,N/A
+03b_ct_full,03b_cortical_thickness_full.csv,2175,254,2175,0,0,"DX, DX_AD_CN, MMSE",969,N/A
+04_multi_complete,04_multimodal_complete.csv,2175,32,2175,0,0,"DX, DX_AD_CN, MMSE",969,ADNI_based_synthetic
+05_multi_missing,05_multimodal_missing.csv,2175,32,2175,0,0,"DX, DX_AD_CN, MMSE",2575,ADNI_based_synthetic
+06_external,06_external_hospital.csv,2175,32,2175,0,0,"DX, DX_AD_CN, MMSE",3538,ExternalHospital

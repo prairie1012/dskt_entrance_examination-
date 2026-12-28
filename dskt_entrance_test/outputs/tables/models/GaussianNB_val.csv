@@ -1,0 +1,4 @@
+﻿model,macro_f1,balanced_accuracy,recall_CN,f1_CN,recall_MCI,f1_MCI,recall_AD,f1_AD,family,config
+GaussianNB [var_smooth=1e-09],0.46,0.4835,0.6491,0.592,0.3299,0.3879,0.4714,0.4,GaussianNB,var_smooth=1e-09
+GaussianNB [var_smooth=1e-06],0.46,0.4835,0.6491,0.592,0.3299,0.3879,0.4714,0.4,GaussianNB,var_smooth=1e-06
+GaussianNB [var_smooth=0.001],0.46,0.4835,0.6491,0.592,0.3299,0.3879,0.4714,0.4,GaussianNB,var_smooth=0.001

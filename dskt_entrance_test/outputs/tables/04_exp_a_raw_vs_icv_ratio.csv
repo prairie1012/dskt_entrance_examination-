@@ -1,0 +1,5 @@
+﻿experiment,n_features,n_test,macro_f1,balanced_accuracy
+A1_Demographics_only,3,435,0.3404,0.4349
+A2_Demo_plus_Raw_MRI,9,435,0.5009,0.5543
+A3_Demo_plus_Raw_MRI_plus_ICV,10,435,0.5035,0.5584
+A4_Demo_plus_ICV_Ratios,9,435,0.4874,0.5464

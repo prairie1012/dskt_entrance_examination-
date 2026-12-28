@@ -1,0 +1,2 @@
+﻿model,macro_f1,balanced_accuracy,recall_CN,f1_CN,recall_MCI,f1_MCI,recall_AD,f1_AD,locked_config,val_macro_f1,n_test
+CatBoost,0.5211,0.5516,0.6337,0.6072,0.4124,0.4762,0.6087,0.48,"depth=4,lr=0.03,cw=Balanced",0.4726,435

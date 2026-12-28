@@ -1,0 +1,2 @@
+﻿model,macro_f1,balanced_accuracy,recall_CN,f1_CN,recall_MCI,f1_MCI,recall_AD,f1_AD,locked_config,val_macro_f1,n_test
+XGBoost,0.5028,0.4859,0.5698,0.5665,0.5979,0.5498,0.2899,0.3922,"depth=3,lr=0.03,n=400",0.4724,435

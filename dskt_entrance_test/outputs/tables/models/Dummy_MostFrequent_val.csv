@@ -1,0 +1,2 @@
+﻿model,macro_f1,balanced_accuracy,recall_CN,f1_CN,recall_MCI,f1_MCI,recall_AD,f1_AD,family,config
+Dummy_MostFrequent [most_frequent],0.2056,0.3333,0.0,0.0,1.0,0.6169,0.0,0.0,Dummy_MostFrequent,most_frequent

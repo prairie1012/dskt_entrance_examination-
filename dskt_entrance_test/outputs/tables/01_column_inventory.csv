@@ -1,0 +1,262 @@
+﻿column_name,inferred_group,dtype_sample,present_in_files,n_files
+ABETA,biomarker,float64,"04_multi_complete, 05_multi_missing, 06_external",3
+AMYLOID_PET,biomarker,float64,"04_multi_complete, 05_multi_missing, 06_external",3
+FDG,biomarker,float64,"04_multi_complete, 05_multi_missing, 06_external",3
+PTAU,biomarker,float64,"04_multi_complete, 05_multi_missing, 06_external",3
+TAU,biomarker,float64,"04_multi_complete, 05_multi_missing, 06_external",3
+LH_Cont_Cing_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Cont_Cing_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Cont_OFC_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_PFCl_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_PFCl_2,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_PFCl_3,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_PFCl_4,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_PFCl_5,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_Par_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_Par_2,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_Par_3,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_Temp_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Cont_pCun_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Default_PFC_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_10,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_11,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_12,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_13,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_4,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_5,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_6,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_7,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_8,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PFC_9,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_PHC_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Par_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Par_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Par_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Par_4,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Temp_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Temp_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Temp_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Temp_4,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_Temp_5,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_pCunPCC_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_pCunPCC_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_pCunPCC_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Default_pCunPCC_4,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_FEF_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_FEF_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_10,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_4,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_5,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_6,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_7,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_8,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_Post_9,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_DorsAttn_PrCv_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Limbic_OFC_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Limbic_OFC_2,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Limbic_TempPole_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Limbic_TempPole_2,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Limbic_TempPole_3,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_Limbic_TempPole_4,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+LH_SalVentAttn_FrOperIns_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_FrOperIns_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_FrOperIns_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_FrOperIns_4,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_Med_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_Med_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_Med_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_PFCl_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_ParOper_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_ParOper_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SalVentAttn_ParOper_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_10,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_11,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_12,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_13,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_14,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_15,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_16,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_4,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_5,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_6,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_7,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_8,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_SomMot_9,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_1,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_10,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_11,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_12,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_13,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_14,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_2,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_3,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_4,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_5,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_6,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_7,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_8,cortical_thickness_parcel,float64,03b_ct_full,1
+LH_Vis_9,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_Cing_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_Cing_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_PFCl_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Cont_PFCl_2,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Cont_PFCl_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_PFCl_4,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_PFCl_5,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_PFCl_6,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_PFCl_7,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_PFCmp_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_PFCmp_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Cont_PFCv_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Cont_Par_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Cont_Par_2,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Cont_Par_3,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Cont_Temp_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Cont_pCun_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_PFCdPFCm_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_PFCdPFCm_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_PFCdPFCm_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_PFCdPFCm_4,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_PFCdPFCm_5,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_PFCdPFCm_6,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_PFCdPFCm_7,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_PFCv_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_Par_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_Par_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_Par_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_Temp_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_Temp_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_Temp_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_Temp_4,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_Temp_5,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_pCunPCC_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_pCunPCC_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Default_pCunPCC_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_FEF_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_FEF_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_10,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_4,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_5,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_6,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_7,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_8,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_Post_9,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_DorsAttn_PrCv_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Limbic_OFC_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Limbic_OFC_2,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Limbic_OFC_3,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Limbic_TempPole_1,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Limbic_TempPole_2,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_Limbic_TempPole_3,cortical_thickness_parcel,float64,"03_ct_reduced, 03b_ct_full",2
+RH_SalVentAttn_FrOperIns_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_FrOperIns_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_FrOperIns_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_FrOperIns_4,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_Med_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_Med_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_Med_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_PrC_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_TempOccPar_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_TempOccPar_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SalVentAttn_TempOccPar_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_10,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_11,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_12,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_13,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_14,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_15,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_16,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_17,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_18,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_19,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_4,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_5,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_6,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_7,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_8,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_SomMot_9,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_1,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_10,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_11,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_12,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_13,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_14,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_15,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_2,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_3,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_4,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_5,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_6,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_7,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_8,cortical_thickness_parcel,float64,03b_ct_full,1
+RH_Vis_9,cortical_thickness_parcel,float64,03b_ct_full,1
+Bilateral_Cont_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Bilateral_Default_mean,cortical_thickness_summary,float64,"03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",4
+Bilateral_DorsAttn_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Bilateral_Limbic_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Bilateral_SalVentAttn_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Bilateral_SomMot_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Bilateral_Vis_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Cont_asymmetry,cortical_thickness_summary,float64,03b_ct_full,1
+Default_PHC_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Default_Parietal_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Default_Temporal_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Default_asymmetry,cortical_thickness_summary,float64,"03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",4
+Default_combined_mean,cortical_thickness_summary,float64,"03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",4
+Default_pCunPCC_mean,cortical_thickness_summary,float64,03b_ct_full,1
+DorsAttn_asymmetry,cortical_thickness_summary,float64,03b_ct_full,1
+Global_cortical_mean,cortical_thickness_summary,float64,03b_ct_full,1
+LH_Cont_mean,cortical_thickness_summary,float64,03b_ct_full,1
+LH_Default_mean,cortical_thickness_summary,float64,"03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",4
+LH_DorsAttn_mean,cortical_thickness_summary,float64,03b_ct_full,1
+LH_Limbic_mean,cortical_thickness_summary,float64,03b_ct_full,1
+LH_SalVentAttn_mean,cortical_thickness_summary,float64,03b_ct_full,1
+LH_SomMot_mean,cortical_thickness_summary,float64,03b_ct_full,1
+LH_Vis_mean,cortical_thickness_summary,float64,03b_ct_full,1
+Limbic_asymmetry,cortical_thickness_summary,float64,03b_ct_full,1
+RH_Cont_mean,cortical_thickness_summary,float64,03b_ct_full,1
+RH_Default_mean,cortical_thickness_summary,float64,"03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",4
+RH_DorsAttn_mean,cortical_thickness_summary,float64,03b_ct_full,1
+RH_Limbic_mean,cortical_thickness_summary,float64,03b_ct_full,1
+RH_SalVentAttn_mean,cortical_thickness_summary,float64,03b_ct_full,1
+RH_SomMot_mean,cortical_thickness_summary,float64,03b_ct_full,1
+RH_Vis_mean,cortical_thickness_summary,float64,03b_ct_full,1
+SalVentAttn_asymmetry,cortical_thickness_summary,float64,03b_ct_full,1
+SomMot_asymmetry,cortical_thickness_summary,float64,03b_ct_full,1
+Vis_asymmetry,cortical_thickness_summary,float64,03b_ct_full,1
+AGE,demographic,float64,"01_mri_dx, 02_mri_mmse, 03_ct_reduced, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",7
+PTEDUCAT,demographic,int64,"01_mri_dx, 02_mri_mmse, 03_ct_reduced, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",7
+PTGENDER,demographic,str,"01_mri_dx, 02_mri_mmse, 03_ct_reduced, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",7
+APOE4,genetic,int64,"04_multi_complete, 05_multi_missing, 06_external",3
+SYNTH_COHORT,identifier_meta,str,"04_multi_complete, 05_multi_missing, 06_external",3
+SYNTH_ID,identifier_meta,str,"01_mri_dx, 02_mri_mmse, 03_ct_reduced, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",7
+Entorhinal_ICV_ratio,mri_icv_ratio,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+Fusiform_ICV_ratio,mri_icv_ratio,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+Hippocampus_ICV_ratio,mri_icv_ratio,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+MidTemp_ICV_ratio,mri_icv_ratio,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+Ventricles_ICV_ratio,mri_icv_ratio,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+WholeBrain_ICV_ratio,mri_icv_ratio,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+Entorhinal,mri_summary_raw,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+Fusiform,mri_summary_raw,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+Hippocampus,mri_summary_raw,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+ICV,mri_summary_raw,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+MidTemp,mri_summary_raw,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+Ventricles,mri_summary_raw,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+WholeBrain,mri_summary_raw,float64,"01_mri_dx, 02_mri_mmse, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+DX,target_or_derived_label,str,"01_mri_dx, 03_ct_reduced, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+DX_AD_CN,target_or_derived_label,str,"01_mri_dx, 03_ct_reduced, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6
+MMSE,target_or_derived_label,float64,"02_mri_mmse, 03_ct_reduced, 03b_ct_full, 04_multi_complete, 05_multi_missing, 06_external",6

@@ -1,0 +1,7 @@
+﻿model,macro_f1,balanced_accuracy,recall_CN,f1_CN,recall_MCI,f1_MCI,recall_AD,f1_AD,family,config
+"LogisticRegression [C=10.0,cw=balanced]",0.4392,0.4971,0.6257,0.5784,0.2371,0.314,0.6286,0.4251,LogisticRegression,"C=10.0,cw=balanced"
+"LogisticRegression [C=1.0,cw=balanced]",0.4382,0.4974,0.6316,0.5822,0.232,0.3093,0.6286,0.4231,LogisticRegression,"C=1.0,cw=balanced"
+"LogisticRegression [C=0.1,cw=balanced]",0.4331,0.4939,0.6316,0.5806,0.2216,0.2976,0.6286,0.4211,LogisticRegression,"C=0.1,cw=balanced"
+"LogisticRegression [C=1.0,cw=None]",0.4311,0.4323,0.5848,0.5682,0.5979,0.5346,0.1143,0.1905,LogisticRegression,"C=1.0,cw=None"
+"LogisticRegression [C=10.0,cw=None]",0.4309,0.4323,0.5848,0.5666,0.5979,0.5358,0.1143,0.1905,LogisticRegression,"C=10.0,cw=None"
+"LogisticRegression [C=0.1,cw=None]",0.4294,0.4306,0.5848,0.5666,0.5928,0.5312,0.1143,0.1905,LogisticRegression,"C=0.1,cw=None"

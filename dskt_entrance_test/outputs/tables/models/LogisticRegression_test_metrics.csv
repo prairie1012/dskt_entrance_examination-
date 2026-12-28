@@ -1,0 +1,2 @@
+﻿model,macro_f1,balanced_accuracy,recall_CN,f1_CN,recall_MCI,f1_MCI,recall_AD,f1_AD,locked_config,val_macro_f1,n_test
+LogisticRegression,0.4848,0.5447,0.6395,0.6094,0.299,0.388,0.6957,0.4571,"C=10.0,cw=balanced",0.4392,435

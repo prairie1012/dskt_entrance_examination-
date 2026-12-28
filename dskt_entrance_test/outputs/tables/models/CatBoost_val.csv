@@ -1,0 +1,9 @@
+﻿model,macro_f1,balanced_accuracy,recall_CN,f1_CN,recall_MCI,f1_MCI,recall_AD,f1_AD,family,config
+"CatBoost [depth=4,lr=0.03,cw=Balanced]",0.4726,0.5106,0.655,0.5957,0.3196,0.4026,0.5571,0.4194,CatBoost,"depth=4,lr=0.03,cw=Balanced"
+"CatBoost [depth=6,lr=0.08,cw=Balanced]",0.4633,0.4765,0.5497,0.5465,0.4227,0.453,0.4571,0.3902,CatBoost,"depth=6,lr=0.08,cw=Balanced"
+"CatBoost [depth=4,lr=0.08,cw=Balanced]",0.4603,0.4847,0.6374,0.5908,0.3454,0.4085,0.4714,0.3815,CatBoost,"depth=4,lr=0.08,cw=Balanced"
+"CatBoost [depth=4,lr=0.03,cw=None]",0.4542,0.4486,0.6023,0.5787,0.5722,0.5286,0.1714,0.2553,CatBoost,"depth=4,lr=0.03,cw=None"
+"CatBoost [depth=6,lr=0.03,cw=Balanced]",0.4477,0.479,0.6082,0.5652,0.3144,0.3801,0.5143,0.3978,CatBoost,"depth=6,lr=0.03,cw=Balanced"
+"CatBoost [depth=6,lr=0.08,cw=None]",0.4441,0.4342,0.5263,0.5263,0.5619,0.5117,0.2143,0.2941,CatBoost,"depth=6,lr=0.08,cw=None"
+"CatBoost [depth=6,lr=0.03,cw=None]",0.4333,0.429,0.5731,0.549,0.5567,0.5143,0.1571,0.2366,CatBoost,"depth=6,lr=0.03,cw=None"
+"CatBoost [depth=4,lr=0.08,cw=None]",0.4277,0.422,0.5556,0.5337,0.5103,0.4853,0.2,0.2642,CatBoost,"depth=4,lr=0.08,cw=None"

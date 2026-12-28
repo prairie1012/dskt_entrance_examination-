@@ -1,0 +1,2 @@
+﻿model,macro_f1,balanced_accuracy,recall_CN,f1_CN,recall_MCI,f1_MCI,recall_AD,f1_AD,locked_config,val_macro_f1,n_test
+GaussianNB,0.5264,0.5409,0.6337,0.5989,0.4381,0.4802,0.5507,0.5,var_smooth=1e-09,0.46,435

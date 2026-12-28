@@ -1,0 +1,27 @@
+﻿dataset,check,tolerance,n_checked,n_exceed_tol,max_abs_error
+01_mri_dx,Ventricles/ICV vs Ventricles_ICV_ratio,1e-05,2175,0,1.8860050118862937e-09
+01_mri_dx,Hippocampus/ICV vs Hippocampus_ICV_ratio,1e-05,2175,0,2.2709827768307989e-10
+01_mri_dx,WholeBrain/ICV vs WholeBrain_ICV_ratio,1e-05,2175,0,5.351794973851298e-08
+01_mri_dx,Entorhinal/ICV vs Entorhinal_ICV_ratio,1e-05,2175,0,1.5254741957473894e-10
+01_mri_dx,Fusiform/ICV vs Fusiform_ICV_ratio,1e-05,2175,0,1.1605739390352365e-09
+01_mri_dx,MidTemp/ICV vs MidTemp_ICV_ratio,1e-05,2175,0,1.2018308084837948e-09
+04_multi_complete,Ventricles/ICV vs Ventricles_ICV_ratio,1e-05,2175,0,1.8860050118862937e-09
+04_multi_complete,Hippocampus/ICV vs Hippocampus_ICV_ratio,1e-05,2175,0,2.2709827768307989e-10
+04_multi_complete,WholeBrain/ICV vs WholeBrain_ICV_ratio,1e-05,2175,0,5.351794973851298e-08
+04_multi_complete,Entorhinal/ICV vs Entorhinal_ICV_ratio,1e-05,2175,0,1.5254741957473894e-10
+04_multi_complete,Fusiform/ICV vs Fusiform_ICV_ratio,1e-05,2175,0,1.1605739390352365e-09
+04_multi_complete,MidTemp/ICV vs MidTemp_ICV_ratio,1e-05,2175,0,1.2018308084837948e-09
+03b_ct_full,(LH_Vis_mean+RH_Vis_mean)/2 vs Bilateral_Vis_mean,1e-05,2175,0,5.000000058430487e-08
+03b_ct_full,(LH-RH)/(LH+RH) vs Vis_asymmetry,1e-05,2175,2175,0.03948528836989863
+03b_ct_full,(LH_SomMot_mean+RH_SomMot_mean)/2 vs Bilateral_SomMot_mean,1e-05,2175,0,5.000000058430487e-08
+03b_ct_full,(LH-RH)/(LH+RH) vs SomMot_asymmetry,1e-05,2175,2172,0.027241400967114204
+03b_ct_full,(LH_DorsAttn_mean+RH_DorsAttn_mean)/2 vs Bilateral_DorsAttn_mean,1e-05,2175,0,5.000000058430487e-08
+03b_ct_full,(LH-RH)/(LH+RH) vs DorsAttn_asymmetry,1e-05,2175,2174,0.03167797694547386
+03b_ct_full,(LH_SalVentAttn_mean+RH_SalVentAttn_mean)/2 vs Bilateral_SalVentAttn_mean,1e-05,2175,0,5.000000058430487e-08
+03b_ct_full,(LH-RH)/(LH+RH) vs SalVentAttn_asymmetry,1e-05,2175,2175,0.029435384049857495
+03b_ct_full,(LH_Limbic_mean+RH_Limbic_mean)/2 vs Bilateral_Limbic_mean,1e-05,2175,0,5.000000058430487e-08
+03b_ct_full,(LH-RH)/(LH+RH) vs Limbic_asymmetry,1e-05,2175,2173,0.05726217574331207
+03b_ct_full,(LH_Cont_mean+RH_Cont_mean)/2 vs Bilateral_Cont_mean,1e-05,2175,0,5.000000058430487e-08
+03b_ct_full,(LH-RH)/(LH+RH) vs Cont_asymmetry,1e-05,2175,2175,0.044667805642832056
+03b_ct_full,(LH_Default_mean+RH_Default_mean)/2 vs Bilateral_Default_mean,1e-05,2175,0,5.000000058430487e-08
+03b_ct_full,(LH-RH)/(LH+RH) vs Default_asymmetry,1e-05,2175,2175,0.03288064340509003
