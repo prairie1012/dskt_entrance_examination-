@@ -32,23 +32,52 @@ dskt_entrance_test/
 
 ## Cài đặt & chạy
 
-Mở PowerShell tại thư mục `D:\DSKT\dskt_entrance_test`:
+### 1. Tải mã nguồn về máy
+```bash
+git clone <link-github-cua-ban>
+cd dskt_entrance_test
+```
 
+### 2. Tạo và kích hoạt môi trường ảo (`.venv`)
+
+**Trên Windows (PowerShell):**
 ```powershell
-# 1. Cài thư viện (nếu chưa cài vào .venv)
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+**Trên macOS / Linux (hoặc Git Bash):**
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+*(Nếu thành công, đầu dòng lệnh trong Terminal sẽ hiện chữ `(.venv)`).*
+
+### 3. Cài đặt thư viện
+```bash
 pip install -r requirements.txt
+```
 
-# 2. Đặt đường dẫn dữ liệu (nếu không đặt ở D:\DSKT\entrance_test)
-$env:DSKT_DATA_DIR = "D:\DSKT\data"
+### 4. Dữ liệu
+Dữ liệu đã được tích hợp sẵn trong thư mục `data/` của repository, bạn không cần tải hay cài đặt thêm.
 
-# 3. Chạy từng bước (hoặc chạy từng model riêng ở Bước 3: 03a -> 03e)
-python src\01_eda.py
-python src\02_missing_noise.py
-python src\03_modeling.py
-python src\04_experiments.py
+*(Tùy chọn)* Nếu bạn muốn trỏ code sang một thư mục dữ liệu khác ở trên máy, hãy chạy thêm lệnh sau trước khi chạy code:
+* **Windows (PowerShell):**
+  ```powershell
+  $env:DSKT_DATA_DIR = "D:\duong-dan-den-data"
 
-# Hoặc chạy toàn bộ từ đầu đến cuối:
-python src\run_all.py
+### 5. Chạy dự án
+Chạy lần lượt từng bước (hoặc chạy từng model riêng ở Bước 3: `03a` -> `03e`):
+```bash
+python src/01_eda.py
+python src/02_missing_noise.py
+python src/03_modeling.py
+python src/04_experiments.py
+```
+
+Hoặc chạy toàn bộ pipeline từ đầu đến cuối bằng 1 lệnh:
+```bash
+python src/run_all.py
 ```
 
 ## Cách tận dụng output để viết báo cáo (6–8 trang)
